@@ -1,48 +1,43 @@
-# Hi there, I'm Nikita Ishchenko! 👋
+### Hi there, I'm Nikita Ishchenko 👋
 
-### Junior Fullstack Developer (React & Node.js) | AI-Assisted Coder
+**Junior QA Automation Engineer (TypeScript | Playwright | API & E2E Testing)**  
+Computer Science Student at NTU "KhPI" (2023–2027) • Kharkiv / Remote (Ukraine)
 
-I am a Junior Fullstack Developer currently pursuing my degree in Computer Science. While my main focus is software engineering, I also have brief practical experience in sales and working with CRMs. This combination taught me a crucial lesson: applications aren't just lines of code, they are tools built to solve real business problems and improve client communication. My core stack includes React, Redux, Node.js, and Express, alongside a strong focus on UI performance optimization. I am a strong advocate for working smart. I actively use AI-assisted tools like Cursor and LLMs to accelerate development, refactor code, and generate logic efficiently. Open to new opportunities where I can contribute to scalable web applications and continue growing as a software engineer.
-
----
-
-### 🚀 What I bring to the table:
-- 💻 **Frontend:** React, Redux Toolkit, TypeScript, Tailwind CSS, Framer Motion, HTML/CSS.
-- ⚙️ **Backend:** Node.js, Express, REST APIs, MongoDB, JWT/API Key Auth.
-- ⚡ **Performance:** Deep understanding of browser rendering, Offscreen Canvas pattern, and UI optimization.
-- 🤖 **AI-Driven:** Active user of VS Code, GitHub Copilot, and LLMs for prompt engineering and rapid development.
-- 🤝 **Soft Skills:** Team leadership, clear communication, and business-oriented mindset.
+Focused on building reliable automated test suites, API/DB validation, and CI/CD quality gates using TypeScript and modern testing frameworks.
 
 ---
 
-### 🛠 Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-</p>
+### 🛠 Tech Stack & QA Skills
+
+- **Test Automation:** Playwright, Jest, TypeScript, JavaScript (ES6+), Page Object Model (POM), Custom Fixtures
+- **Testing Scope:** E2E UI Testing, REST API Testing (Playwright Request / Postman / Swagger), Unit & Integration Testing, Regression, Smoke, Test Design (Checklists, Bug Reports)
+- **Databases & Caching:** PostgreSQL, MongoDB, Mongoose, Redis, SQLite (`NUMERIC` precision & schema validation)
+- **CI/CD & DevOps:** GitHub Actions, Docker (Multi-stage builds), Git, HTML / Coverage Reporting
+- **Web Stack (Testing Foundation):** Node.js, Express.js, React, Redux Toolkit
 
 ---
 
-### 🔥 Featured Projects
+### 🚀 Highlighted Projects
 
-* 🌍 **[Weather Forecast](https://github.com/IshNekittt/weather-forecast)**
-  A high-performance weather app. Optimized complex UI animations (D3.js wind particles) using the **Offscreen Canvas pattern** and `globalCompositeOperation` to significantly reduce CPU load and improve FPS on mobile devices.
-  
-* 🖼 **[Texture Website](https://github.com/IshNekittt/texture-website-frontend)**
-  A full-stack application for managing texture assets. Built with React/Redux Toolkit on the frontend and a secure Node.js/Express REST API (MongoDB, JWT/API Key auth) on the backend.
+1. **[Quant Trading Engine & Backtester (`crypto-bot`)](https://github.com/IshNekittt/crypto-bot)**  
+   *TypeScript • Node.js • Jest (997 tests / 49 suites) • PostgreSQL • Docker • GitHub Actions*  
+   - Built an event-driven trading & zero-lookahead backtesting engine with strict `decimal.js` arithmetic.
+   - Engineered a **997-test Jest suite (49 suites)** covering risk limits, state machine transitions, execution edge cases, and database integrity with automated CI coverage reporting on GitHub Pages.
+   - Maintained detailed architectural invariants and root-cause postmortems (`AGENTS.md`).
 
-* 🛡 **[Code Guard](https://github.com/IshNekittt/code-guard-frontend)**
-  A collaborative web application. Actively contributed to UI component creation, state management, and handled 200+ commits ensuring version control stability via Git.
+2. **[Texture Assets Platform (Frontend & Backend)](https://github.com/IshNekittt/texture-website-frontend)** *(E2E Playwright Suite — in progress)*  
+   *React • Redux Toolkit • Node.js • Express • MongoDB • JWT Auth*  
+   - Full-stack asset management platform with JWT/API-key authentication and REST API ([Backend](https://github.com/IshNekittt/texture-website-backend)).
+   - *(Currently building a dedicated **Playwright + TypeScript** E2E & API automation framework with GitHub Actions CI).*
+
+3. **[Code Guard — Personal Finance Tracker](https://github.com/IshNekittt/code-guard-frontend)**  
+   *Team Lead • Code Reviewer • React • Node.js • Git*  
+   - Led a small team of developers: coordinated tasks, resolved merge conflicts, conducted strict code reviews, and ensured regression-free releases.
 
 ---
 
-### 📫 Let's Connect!
-- **LinkedIn:** [Nikita Ishchenko](https://www.linkedin.com/in/nikita-ishchenko/)
+### 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/nikita-ishchenko](https://www.linkedin.com/in/nikita-ishchenko)
+- **Telegram:** [@u_n_d_e_f_i_n_e_d](https://t.me/u_n_d_e_f_i_n_e_d)
 - **Email:** nikitaishchenko334@gmail.com
